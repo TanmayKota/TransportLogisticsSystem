@@ -1,0 +1,207 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Projects\\C#\\TruckTrackingAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0CE3ECF4-5D01-4DF9-8B4B-C025CB625311}|TruckTrackingAPI\\TruckTrackingAPI.csproj|d:\\projects\\c#\\trucktrackingapi\\trucktrackingapi\\models\\inmemorystore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CE3ECF4-5D01-4DF9-8B4B-C025CB625311}|TruckTrackingAPI\\TruckTrackingAPI.csproj|solutionrelative:trucktrackingapi\\models\\inmemorystore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CE3ECF4-5D01-4DF9-8B4B-C025CB625311}|TruckTrackingAPI\\TruckTrackingAPI.csproj|d:\\projects\\c#\\trucktrackingapi\\trucktrackingapi\\models\\checkpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CE3ECF4-5D01-4DF9-8B4B-C025CB625311}|TruckTrackingAPI\\TruckTrackingAPI.csproj|solutionrelative:trucktrackingapi\\models\\checkpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CE3ECF4-5D01-4DF9-8B4B-C025CB625311}|TruckTrackingAPI\\TruckTrackingAPI.csproj|d:\\projects\\c#\\trucktrackingapi\\trucktrackingapi\\controllers\\vehiclescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CE3ECF4-5D01-4DF9-8B4B-C025CB625311}|TruckTrackingAPI\\TruckTrackingAPI.csproj|solutionrelative:trucktrackingapi\\controllers\\vehiclescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CE3ECF4-5D01-4DF9-8B4B-C025CB625311}|TruckTrackingAPI\\TruckTrackingAPI.csproj|d:\\projects\\c#\\trucktrackingapi\\trucktrackingapi\\controllers\\checkincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CE3ECF4-5D01-4DF9-8B4B-C025CB625311}|TruckTrackingAPI\\TruckTrackingAPI.csproj|solutionrelative:trucktrackingapi\\controllers\\checkincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CE3ECF4-5D01-4DF9-8B4B-C025CB625311}|TruckTrackingAPI\\TruckTrackingAPI.csproj|d:\\projects\\c#\\trucktrackingapi\\trucktrackingapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0CE3ECF4-5D01-4DF9-8B4B-C025CB625311}|TruckTrackingAPI\\TruckTrackingAPI.csproj|solutionrelative:trucktrackingapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CE3ECF4-5D01-4DF9-8B4B-C025CB625311}|TruckTrackingAPI\\TruckTrackingAPI.csproj|d:\\projects\\c#\\trucktrackingapi\\trucktrackingapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0CE3ECF4-5D01-4DF9-8B4B-C025CB625311}|TruckTrackingAPI\\TruckTrackingAPI.csproj|solutionrelative:trucktrackingapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CE3ECF4-5D01-4DF9-8B4B-C025CB625311}|TruckTrackingAPI\\TruckTrackingAPI.csproj|d:\\projects\\c#\\trucktrackingapi\\trucktrackingapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CE3ECF4-5D01-4DF9-8B4B-C025CB625311}|TruckTrackingAPI\\TruckTrackingAPI.csproj|solutionrelative:trucktrackingapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CE3ECF4-5D01-4DF9-8B4B-C025CB625311}|TruckTrackingAPI\\TruckTrackingAPI.csproj|d:\\projects\\c#\\trucktrackingapi\\trucktrackingapi\\trucktrackingapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0CE3ECF4-5D01-4DF9-8B4B-C025CB625311}|TruckTrackingAPI\\TruckTrackingAPI.csproj|solutionrelative:trucktrackingapi\\trucktrackingapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CE3ECF4-5D01-4DF9-8B4B-C025CB625311}|TruckTrackingAPI\\TruckTrackingAPI.csproj|d:\\projects\\c#\\trucktrackingapi\\trucktrackingapi\\services\\trackingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CE3ECF4-5D01-4DF9-8B4B-C025CB625311}|TruckTrackingAPI\\TruckTrackingAPI.csproj|solutionrelative:trucktrackingapi\\services\\trackingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CE3ECF4-5D01-4DF9-8B4B-C025CB625311}|TruckTrackingAPI\\TruckTrackingAPI.csproj|d:\\projects\\c#\\trucktrackingapi\\trucktrackingapi\\models\\position.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CE3ECF4-5D01-4DF9-8B4B-C025CB625311}|TruckTrackingAPI\\TruckTrackingAPI.csproj|solutionrelative:trucktrackingapi\\models\\position.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CE3ECF4-5D01-4DF9-8B4B-C025CB625311}|TruckTrackingAPI\\TruckTrackingAPI.csproj|d:\\projects\\c#\\trucktrackingapi\\trucktrackingapi\\models\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CE3ECF4-5D01-4DF9-8B4B-C025CB625311}|TruckTrackingAPI\\TruckTrackingAPI.csproj|solutionrelative:trucktrackingapi\\models\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Projects\\C#\\TruckTrackingAPI\\TruckTrackingAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "TruckTrackingAPI\\appsettings.json",
+              "ToolTip": "D:\\Projects\\C#\\TruckTrackingAPI\\TruckTrackingAPI\\appsettings.json",
+              "RelativeToolTip": "TruckTrackingAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-15T09:37:26.97Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Projects\\C#\\TruckTrackingAPI\\TruckTrackingAPI\\Program.cs",
+              "RelativeDocumentMoniker": "TruckTrackingAPI\\Program.cs",
+              "ToolTip": "D:\\Projects\\C#\\TruckTrackingAPI\\TruckTrackingAPI\\Program.cs",
+              "RelativeToolTip": "TruckTrackingAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T09:28:23.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CheckinController.cs",
+              "DocumentMoniker": "D:\\Projects\\C#\\TruckTrackingAPI\\TruckTrackingAPI\\Controllers\\CheckinController.cs",
+              "RelativeDocumentMoniker": "TruckTrackingAPI\\Controllers\\CheckinController.cs",
+              "ToolTip": "D:\\Projects\\C#\\TruckTrackingAPI\\TruckTrackingAPI\\Controllers\\CheckinController.cs",
+              "RelativeToolTip": "TruckTrackingAPI\\Controllers\\CheckinController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T09:28:16.798Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "VehiclesController.cs",
+              "DocumentMoniker": "D:\\Projects\\C#\\TruckTrackingAPI\\TruckTrackingAPI\\Controllers\\VehiclesController.cs",
+              "RelativeDocumentMoniker": "TruckTrackingAPI\\Controllers\\VehiclesController.cs",
+              "ToolTip": "D:\\Projects\\C#\\TruckTrackingAPI\\TruckTrackingAPI\\Controllers\\VehiclesController.cs",
+              "RelativeToolTip": "TruckTrackingAPI\\Controllers\\VehiclesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T09:28:03.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TrackingService.cs",
+              "DocumentMoniker": "D:\\Projects\\C#\\TruckTrackingAPI\\TruckTrackingAPI\\Services\\TrackingService.cs",
+              "RelativeDocumentMoniker": "TruckTrackingAPI\\Services\\TrackingService.cs",
+              "ToolTip": "D:\\Projects\\C#\\TruckTrackingAPI\\TruckTrackingAPI\\Services\\TrackingService.cs",
+              "RelativeToolTip": "TruckTrackingAPI\\Services\\TrackingService.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAIwD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T09:27:37.065Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TruckTrackingAPI",
+              "DocumentMoniker": "D:\\Projects\\C#\\TruckTrackingAPI\\TruckTrackingAPI\\TruckTrackingAPI.csproj",
+              "RelativeDocumentMoniker": "TruckTrackingAPI\\TruckTrackingAPI.csproj",
+              "ToolTip": "D:\\Projects\\C#\\TruckTrackingAPI\\TruckTrackingAPI\\TruckTrackingAPI.csproj",
+              "RelativeToolTip": "TruckTrackingAPI\\TruckTrackingAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-15T09:27:18.37Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "InMemoryStore.cs",
+              "DocumentMoniker": "D:\\Projects\\C#\\TruckTrackingAPI\\TruckTrackingAPI\\Models\\InMemoryStore.cs",
+              "RelativeDocumentMoniker": "TruckTrackingAPI\\Models\\InMemoryStore.cs",
+              "ToolTip": "D:\\Projects\\C#\\TruckTrackingAPI\\TruckTrackingAPI\\Models\\InMemoryStore.cs",
+              "RelativeToolTip": "TruckTrackingAPI\\Models\\InMemoryStore.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAL8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T09:27:07.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Checkpoint.cs",
+              "DocumentMoniker": "D:\\Projects\\C#\\TruckTrackingAPI\\TruckTrackingAPI\\Models\\Checkpoint.cs",
+              "RelativeDocumentMoniker": "TruckTrackingAPI\\Models\\Checkpoint.cs",
+              "ToolTip": "D:\\Projects\\C#\\TruckTrackingAPI\\TruckTrackingAPI\\Models\\Checkpoint.cs",
+              "RelativeToolTip": "TruckTrackingAPI\\Models\\Checkpoint.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T09:26:44.815Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\Projects\\C#\\TruckTrackingAPI\\TruckTrackingAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "TruckTrackingAPI\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\Projects\\C#\\TruckTrackingAPI\\TruckTrackingAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "TruckTrackingAPI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAcAAAAAAAAAAADwvyYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-15T09:37:32.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Position.cs",
+              "DocumentMoniker": "D:\\Projects\\C#\\TruckTrackingAPI\\TruckTrackingAPI\\Models\\Position.cs",
+              "RelativeDocumentMoniker": "TruckTrackingAPI\\Models\\Position.cs",
+              "ToolTip": "D:\\Projects\\C#\\TruckTrackingAPI\\TruckTrackingAPI\\Models\\Position.cs",
+              "RelativeToolTip": "TruckTrackingAPI\\Models\\Position.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T09:26:56.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Vehicle.cs",
+              "DocumentMoniker": "D:\\Projects\\C#\\TruckTrackingAPI\\TruckTrackingAPI\\Models\\Vehicle.cs",
+              "RelativeDocumentMoniker": "TruckTrackingAPI\\Models\\Vehicle.cs",
+              "ToolTip": "D:\\Projects\\C#\\TruckTrackingAPI\\TruckTrackingAPI\\Models\\Vehicle.cs",
+              "RelativeToolTip": "TruckTrackingAPI\\Models\\Vehicle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T09:26:32.77Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

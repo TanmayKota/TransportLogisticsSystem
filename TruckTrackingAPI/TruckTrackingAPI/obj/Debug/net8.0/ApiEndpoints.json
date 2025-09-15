@@ -1,0 +1,70 @@
+[
+  {
+    "ContainingType": "TruckTrackingAPI.Controllers.CheckinController",
+    "Method": "Checkin",
+    "RelativePath": "api/checkin",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "body",
+        "Type": "TruckTrackingAPI.Controllers.CheckinController\u002BCheckinDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TruckTrackingAPI.Controllers.VehiclesController",
+    "Method": "GetAll",
+    "RelativePath": "api/Vehicles",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TruckTrackingAPI.Controllers.VehiclesController",
+    "Method": "GetCheckpoints",
+    "RelativePath": "api/Vehicles/{vehicleId}/checkpoints",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "vehicleId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TruckTrackingAPI.Controllers.CheckinController",
+    "Method": "LogArrival",
+    "RelativePath": "api/vehicles/{vehicleId}/checkpoints/{checkpointId}/arrival",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "vehicleId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "checkpointId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "body",
+        "Type": "TruckTrackingAPI.Controllers.CheckinController\u002BArrivalDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
